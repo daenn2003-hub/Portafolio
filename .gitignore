@@ -1,0 +1,23 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Django
+*.sqlite3
+staticfiles/
+media/
+.env
+
+# Herramientas y sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

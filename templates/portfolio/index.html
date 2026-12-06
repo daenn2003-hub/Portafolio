@@ -1,0 +1,832 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daniel Álvarez | Software Developer</title>
+
+    <meta name="description"
+          content="Portafolio profesional de Daniel Álvarez. Ingeniería en Sistemas, desarrollo de software, ingeniería de datos y tecnología.">
+    <meta name="author" content="Daniel Álvarez">
+    <meta name="theme-color" content="#101311">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Daniel Álvarez | Software Developer">
+    <meta property="og:description"
+          content="Portafolio profesional de Daniel Álvarez: desarrollo de software, ingeniería de datos e innovación tecnológica.">
+    <meta property="og:locale" content="es_GT">
+
+    <link rel="icon" type="image/svg+xml" href="{% static 'images/favicon.svg' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Daniel Álvarez",
+        "jobTitle": "Software Developer",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "GT",
+            "addressLocality": "Guatemala"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/daniel-alvarez-8118b5289/"
+        ],
+        "knowsAbout": [
+            "Desarrollo de software",
+            "Ingeniería de datos",
+            "Python",
+            "Django",
+            "JavaScript",
+            "MongoDB",
+            "Inteligencia artificial"
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#inicio" aria-label="Daniel Álvarez, ir al inicio">DA<span>.</span></a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Abrir navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#stack">Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main id="contenido">
+
+        <!-- INICIO -->
+        <section id="inicio" class="hero-section">
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-7">
+                        <div class="hero-content">
+
+                            <span class="status">
+                                <span class="status-dot"></span>
+                                DESARROLLO DE SOFTWARE &amp; TECNOLOGÍA
+                            </span>
+
+                            <p class="hero-greeting">
+                                Hola, soy Daniel Álvarez
+                            </p>
+
+                            <h1>
+                                Transformando ideas en
+                                <span>soluciones tecnológicas.</span>
+                            </h1>
+
+                            <p class="hero-description">
+                                Profesional del área tecnológica con pensum cerrado
+                                en Ingeniería en Sistemas. Enfocado en desarrollo de
+                                software, ingeniería de datos e innovación tecnológica.
+                            </p>
+
+                            <div class="hero-buttons">
+                                <a href="#proyectos" class="btn-primary-custom">
+                                    Explorar proyectos ↗
+                                </a>
+
+                                <a href="#sobre-mi" class="btn-secondary-custom">
+                                    Conocer más
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 d-none d-lg-flex justify-content-lg-end">
+                        <div class="hero-terminal" aria-hidden="true">
+                            <div class="terminal-bar">
+                                <span class="terminal-dot terminal-dot-red"></span>
+                                <span class="terminal-dot terminal-dot-yellow"></span>
+                                <span class="terminal-dot terminal-dot-green"></span>
+                                <span class="terminal-file">perfil.py</span>
+                            </div>
+                            <pre><code><span class="token-keyword">class</span> <span class="token-class">DanielAlvarez</span>:
+    rol = <span class="token-string">"Software Developer"</span>
+    enfoque = [<span class="token-string">"Datos"</span>, <span class="token-string">"IA"</span>, <span class="token-string">"Seguridad"</span>]
+    stack = [<span class="token-string">"Python"</span>, <span class="token-string">"Django"</span>, <span class="token-string">"JavaScript"</span>]
+
+    <span class="token-keyword">def</span> <span class="token-function">construir</span>(self, idea):
+        <span class="token-keyword">return</span> <span class="token-string">"soluciones con impacto"</span></code></pre>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="hero-footer">
+                    <span>PYTHON · DJANGO · JAVASCRIPT · MONGODB</span>
+                    <span>GUATEMALA, GT.</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi" class="section-padding">
+            <div class="container">
+
+                <p class="section-label">01 / SOBRE MÍ</p>
+
+                <div class="row align-items-center g-5 mt-2">
+
+                    <!-- Presentación -->
+                    <div class="col-lg-7" data-reveal>
+
+                        <h2 class="about-title">
+                            Tecnología, datos e ideas
+                            <span>convertidas en soluciones.</span>
+                        </h2>
+
+                        <p class="about-description">
+                            Soy profesional del área tecnológica y cuento
+                            con pensum cerrado de Ingeniería en Sistemas
+                            en la Universidad Mariano Gálvez de Guatemala (UMG).
+                        </p>
+
+                        <p class="about-description">
+                            Actualmente me desempeño en el ámbito tecnológico,
+                            participando en procesos de gestión, procesamiento
+                            y transformación de datos, así como en el desarrollo
+                            de soluciones utilizando diferentes tecnologías.
+                        </p>
+
+                        <p class="about-description">
+                            Mi interés profesional se centra en la ingeniería
+                            de datos, el desarrollo de software, las bases
+                            de datos y la aplicación de inteligencia artificial
+                            para crear soluciones tecnológicas.
+                        </p>
+
+                        <p class="about-description">
+                            Como parte de mi crecimiento académico, tengo
+                            previsto iniciar en 2027 una Maestría en
+                            Seguridad Informática en la UMG.
+                        </p>
+
+                        <a href="https://www.linkedin.com/in/daniel-alvarez-8118b5289/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="about-link">
+                            Conoce mi perfil profesional ↗
+                        </a>
+
+                    </div>
+
+                    <!-- Áreas de interés y formación -->
+                    <div class="col-lg-5" data-reveal>
+
+                        <div class="about-panel">
+
+                            <div class="about-panel-header">
+                                <span>ÁREAS DE INTERÉS</span>
+                                <span class="panel-symbol">✳</span>
+                            </div>
+
+                            <div class="about-skill">
+                                <div class="skill-icon">⌘</div>
+
+                                <div>
+                                    <h4>Desarrollo de software</h4>
+                                    <p>Aplicaciones web y soluciones digitales</p>
+                                </div>
+                            </div>
+
+                            <div class="about-skill">
+                                <div class="skill-icon">▤</div>
+
+                                <div>
+                                    <h4>Ingeniería de datos</h4>
+                                    <p>Gestión, transformación y bases de datos</p>
+                                </div>
+                            </div>
+
+                            <div class="about-skill">
+                                <div class="skill-icon">✧</div>
+
+                                <div>
+                                    <h4>Inteligencia artificial</h4>
+                                    <p>Automatización y herramientas inteligentes</p>
+                                </div>
+                            </div>
+
+                            <div class="about-skill">
+                                <div class="skill-icon">⌘</div>
+
+                                <div>
+                                    <h4>Seguridad informática</h4>
+                                    <p>Formación y especialización profesional</p>
+                                </div>
+                            </div>
+
+                            <div class="about-panel-header about-panel-header-spaced">
+                                <span>FORMACIÓN ACADÉMICA</span>
+                                <span class="panel-symbol">✳</span>
+                            </div>
+
+                            <div class="about-skill">
+                                <div class="skill-icon">01</div>
+
+                                <div>
+                                    <h4>Ingeniería en Sistemas</h4>
+                                    <p>Universidad Mariano Gálvez · Pensum cerrado</p>
+                                </div>
+                            </div>
+
+                            <div class="about-skill">
+                                <div class="skill-icon">02</div>
+
+                                <div>
+                                    <h4>Maestría en Seguridad Informática</h4>
+                                    <p>UMG · Inicio previsto 2027</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="section-padding">
+            <div class="container">
+
+                <p class="section-label">02 / PORTAFOLIO</p>
+
+                <div class="projects-heading" data-reveal>
+
+                    <div>
+                        <h2>Proyectos destacados.</h2>
+
+                        <p>
+                            Proyectos y soluciones que reflejan mi formación,
+                            experiencia e interés por la tecnología,
+                            el desarrollo de software y el análisis de datos.
+                        </p>
+                    </div>
+
+                    <span class="projects-count">02 PROYECTOS</span>
+
+                </div>
+
+                <div class="row g-4 mt-4">
+
+                    <!-- Proyecto 1 -->
+                    <div class="col-lg-6" data-reveal>
+                        <article class="project-card">
+
+                            <div class="project-top">
+                                <span class="project-number">01</span>
+                                <span class="project-type">DESARROLLO WEB</span>
+                            </div>
+
+                            <div class="project-visual pawn-visual" aria-hidden="true">
+                                <span class="visual-icon">⌕</span>
+                                <span class="visual-title">EMPEÑOS</span>
+                                <span class="visual-subtitle">PLATAFORMA WEB</span>
+                            </div>
+
+                            <div class="project-info">
+
+                                <h3>Página de Empeños</h3>
+
+                                <p>
+                                    Simulación de una plataforma web para un
+                                    negocio de empeños, enfocada en presentar
+                                    información y servicios mediante una
+                                    interfaz intuitiva.
+                                </p>
+
+                                <div class="tech-list">
+                                    <span>Python</span>
+                                    <span>PHP</span>
+                                    <span>JavaScript</span>
+                                    <span>HTML</span>
+                                    <span>Bootstrap</span>
+                                    <span>SQL</span>
+                                </div>
+
+                                <div class="project-actions">
+                                    <button type="button"
+                                            class="project-button"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#project-empenos">
+                                        Ver detalles ↗
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </article>
+                    </div>
+
+
+                    <!-- Proyecto 2 -->
+                    <div class="col-lg-6" data-reveal>
+                        <article class="project-card">
+
+                            <div class="project-top">
+                                <span class="project-number">02</span>
+                                <span class="project-type">INGENIERÍA DE DATOS</span>
+                            </div>
+
+                            <div class="project-visual datascope-visual" aria-hidden="true">
+                                <span class="visual-icon">⌘</span>
+                                <span class="visual-title">DataScope</span>
+                                <span class="visual-subtitle">DATA INTELLIGENCE</span>
+                            </div>
+
+                            <div class="project-info">
+
+                                <h3>DataScope – Explorador inteligente</h3>
+
+                                <p>
+                                    Plataforma web en desarrollo orientada
+                                    a la exploración y análisis de conjuntos
+                                    de datos. Busca facilitar la identificación
+                                    de patrones, valores atípicos y la
+                                    generación de visualizaciones e informes.
+                                </p>
+
+                                <div class="tech-list">
+                                    <span>Python</span>
+                                    <span>Django</span>
+                                    <span>MongoDB</span>
+                                    <span>Pandas</span>
+                                    <span>JavaScript</span>
+                                    <span>Bootstrap</span>
+                                </div>
+
+                                <div class="project-actions">
+                                    <button type="button"
+                                            class="project-button"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#project-datascope">
+                                        Ver detalles ↗
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- STACK TECNOLÓGICO -->
+        <section id="stack" class="section-padding">
+            <div class="container">
+
+                <p class="section-label">03 / STACK TECNOLÓGICO</p>
+
+                <div class="tech-heading" data-reveal>
+                    <h2>Herramientas con las que construyo.</h2>
+                    <p>
+                        Tecnologías que utilizo para desarrollar aplicaciones,
+                        procesar información y convertir datos en decisiones.
+                    </p>
+                </div>
+
+                <div class="row g-4 mt-4">
+
+                    <div class="col-md-6 col-xl-3" data-reveal>
+                        <article class="tech-category">
+                            <div class="category-header">
+                                <div class="category-icon" aria-hidden="true">&lt;/&gt;</div>
+                                <h3>Lenguajes</h3>
+                            </div>
+                            <div class="technology-list">
+                                <span>Python</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>SQL</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-3" data-reveal>
+                        <article class="tech-category">
+                            <div class="category-header">
+                                <div class="category-icon" aria-hidden="true">⌘</div>
+                                <h3>Desarrollo web</h3>
+                            </div>
+                            <div class="technology-list">
+                                <span>Django</span>
+                                <span>Bootstrap</span>
+                                <span>Diseño responsive</span>
+                                <span>Formularios</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-3" data-reveal>
+                        <article class="tech-category">
+                            <div class="category-header">
+                                <div class="category-icon" aria-hidden="true">▤</div>
+                                <h3>Datos</h3>
+                            </div>
+                            <div class="technology-list">
+                                <span>MongoDB</span>
+                                <span>SQL</span>
+                                <span>Pandas</span>
+                                <span>Modelado de datos</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-3" data-reveal>
+                        <article class="tech-category">
+                            <div class="category-header">
+                                <div class="category-icon" aria-hidden="true">⚙</div>
+                                <h3>Herramientas</h3>
+                            </div>
+                            <div class="technology-list">
+                                <span>Git</span>
+                                <span>GitHub</span>
+                                <span>VS Code</span>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+
+                <div class="tech-note">
+                    <span class="note-dot"></span>
+                    Stack en constante evolución: actualmente amplío mis conocimientos
+                    en ingeniería de datos, inteligencia artificial y seguridad informática.
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="section-padding">
+            <div class="container">
+
+                <p class="section-label">04 / CONTACTO</p>
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5" data-reveal>
+
+                        <h2>¿Hablamos?</h2>
+
+                        <p class="contact-description">
+                            Estoy abierto a conectar con profesionales,
+                            colaborar en proyectos y explorar nuevas oportunidades
+                            en el ámbito tecnológico.
+                        </p>
+
+                        <ul class="contact-details">
+                            <li>
+                                <span class="contact-label">Ubicación</span>
+                                <span>Guatemala, GT</span>
+                            </li>
+                            <li>
+                                <span class="contact-label">Disponibilidad</span>
+                                <span>Abierto a oportunidades</span>
+                            </li>
+                            <li>
+                                <span class="contact-label">Respuesta</span>
+                                <span>Normalmente en 24–48 horas</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://www.linkedin.com/in/daniel-alvarez-8118b5289/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="about-link">
+                            Conecta conmigo en LinkedIn ↗
+                        </a>
+
+                    </div>
+
+                    <div class="col-lg-7" data-reveal>
+
+                        <div class="contact-form-card">
+
+                            <h3>Envíame un mensaje</h3>
+                            <p class="contact-form-intro">
+                                Cuéntame sobre tu proyecto, propuesta o simplemente
+                                saluda. Tus datos solo se usarán para responderte.
+                            </p>
+
+                            {% if messages %}
+                            <div class="contact-alerts" aria-live="polite">
+                                {% for message in messages %}
+                                <div class="alert alert-{{ message.tags }}" role="status">
+                                    {{ message }}
+                                </div>
+                                {% endfor %}
+                            </div>
+                            {% endif %}
+
+                            {% if form.non_field_errors %}
+                            <div class="alert alert-danger" role="alert">
+                                {% for error in form.non_field_errors %}
+                                <span>{{ error }}</span>
+                                {% endfor %}
+                            </div>
+                            {% endif %}
+
+                            <form method="post" action="{% url 'contact' %}" class="contact-form">
+                                {% csrf_token %}
+
+                                <div class="hp-wrap" aria-hidden="true">
+                                    {{ form.website }}
+                                </div>
+
+                                <div class="row g-3">
+
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="{{ form.name.id_for_label }}">
+                                            {{ form.name.label }}
+                                        </label>
+                                        {{ form.name }}
+                                        <div class="field-error" id="error-id_name">
+                                            {% for error in form.name.errors %}<span>{{ error }}</span>{% endfor %}
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="{{ form.email.id_for_label }}">
+                                            {{ form.email.label }}
+                                        </label>
+                                        {{ form.email }}
+                                        <div class="field-error" id="error-id_email">
+                                            {% for error in form.email.errors %}<span>{{ error }}</span>{% endfor %}
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label" for="{{ form.subject.id_for_label }}">
+                                            {{ form.subject.label }}
+                                        </label>
+                                        {{ form.subject }}
+                                        <div class="field-error" id="error-id_subject">
+                                            {% for error in form.subject.errors %}<span>{{ error }}</span>{% endfor %}
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label" for="{{ form.message.id_for_label }}">
+                                            {{ form.message.label }}
+                                        </label>
+                                        {{ form.message }}
+                                        <div class="field-error" id="error-id_message">
+                                            {% for error in form.message.errors %}<span>{{ error }}</span>{% endfor %}
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit" class="btn-primary-custom contact-submit">
+                                            Enviar mensaje ↗
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-top">
+
+                <a class="footer-brand" href="#inicio">DA<span>.</span></a>
+
+                <nav aria-label="Navegación del pie de página">
+                    <ul class="footer-links">
+                        <li><a href="#sobre-mi">Sobre mí</a></li>
+                        <li><a href="#proyectos">Proyectos</a></li>
+                        <li><a href="#stack">Stack</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <a class="footer-social"
+                   href="https://www.linkedin.com/in/daniel-alvarez-8118b5289/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Perfil de LinkedIn de Daniel Álvarez">
+                    in
+                </a>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© {{ year }} Daniel Álvarez. Todos los derechos reservados.</p>
+                <p>Diseñado y desarrollado con Django.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Volver al inicio">
+        ↑
+    </button>
+
+
+    <!-- MODALES DE PROYECTOS -->
+    <div class="modal fade" id="project-empenos" tabindex="-1"
+         aria-labelledby="project-empenos-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal">
+
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-eyebrow">01 / DESARROLLO WEB</span>
+                        <h2 class="modal-title" id="project-empenos-title">Página de Empeños</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                            aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <p>
+                        Simulación de una plataforma web para un negocio de
+                        empeños. El proyecto se enfocó en organizar la
+                        información de los servicios y presentarla mediante
+                        una interfaz clara, intuitiva y adaptable a distintos
+                        dispositivos.
+                    </p>
+
+                    <h6>Lo que incluye</h6>
+
+                    <ul class="project-detail-list">
+                        <li>Página de inicio con presentación del negocio y servicios.</li>
+                        <li>Estructura de navegación sencilla para el usuario.</li>
+                        <li>Interfaz responsive construida con Bootstrap.</li>
+                        <li>Formulario de contacto para solicitudes de información.</li>
+                        <li>Organización de contenido y datos en una base SQL.</li>
+                    </ul>
+
+                    <h6>Tecnologías utilizadas</h6>
+
+                    <div class="tech-list">
+                        <span>Python</span>
+                        <span>PHP</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>Bootstrap</span>
+                        <span>SQL</span>
+                    </div>
+
+                    <p class="modal-status">
+                        <span class="note-dot"></span>
+                        Proyecto de portafolio · Simulación académica y personal.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="project-button" data-bs-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="project-datascope" tabindex="-1"
+         aria-labelledby="project-datascope-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal">
+
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-eyebrow">02 / INGENIERÍA DE DATOS</span>
+                        <h2 class="modal-title" id="project-datascope-title">DataScope – Explorador inteligente</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                            aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <p>
+                        Plataforma web en desarrollo para explorar y analizar
+                        conjuntos de datos. El objetivo es facilitar la
+                        identificación de patrones y valores atípicos, así como
+                        la generación de visualizaciones e informes que apoyen
+                        la toma de decisiones.
+                    </p>
+
+                    <h6>Enfoque del proyecto</h6>
+
+                    <ul class="project-detail-list">
+                        <li>Carga y exploración inicial de conjuntos de datos.</li>
+                        <li>Detección de patrones, valores atípicos y datos faltantes.</li>
+                        <li>Estadísticas descriptivas y resúmenes automáticos.</li>
+                        <li>Visualizaciones interactivas para el análisis.</li>
+                        <li>Generación de informes exportables.</li>
+                    </ul>
+
+                    <h6>Tecnologías previstas</h6>
+
+                    <div class="tech-list">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>MongoDB</span>
+                        <span>Pandas</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                    </div>
+
+                    <p class="modal-status">
+                        <span class="note-dot"></span>
+                        Proyecto en desarrollo · Enfoque en ingeniería y análisis de datos.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="project-button" data-bs-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+
+</html>

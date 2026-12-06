@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Daniel Álvarez">
+    <rect width="64" height="64" rx="14" fill="#101311"/>
+    <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#344a3b" stroke-width="2"/>
+    <text x="32" y="43" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="26" font-weight="700" fill="#f4f7f4">DA</text>
+    <circle cx="51" cy="41" r="3" fill="#b5f3c9"/>
+</svg>
