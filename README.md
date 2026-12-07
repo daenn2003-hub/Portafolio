@@ -4,6 +4,14 @@ Portafolio personal desarrollado con **Django 6** y **MongoDB**. Presenta el
 perfil profesional, proyectos destacados, stack tecnológico y un formulario de
 contacto funcional cuyos mensajes se guardan en MongoDB.
 
+## Despliegue rápido
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/daenn2003-hub/Portafolio)
+
+El repositorio incluye `render.yaml`, `build.sh` y `Procfile`. La guía completa
+para crear MongoDB Atlas, desplegar, cargar la foto y poner el enlace en el CV
+está en [DEPLOY.md](DEPLOY.md).
+
 ## Características
 
 - Diseño responsive con Bootstrap 5 y estilos propios.
@@ -263,6 +271,16 @@ manage.py
   hero o la sección de contacto.
 
 ## Despliegue
+
+### Render (recomendado)
+
+El repositorio incluye `render.yaml`, `build.sh` y `Procfile`. Render ejecuta
+`collectstatic` y `migrate` durante el build, arranca con Gunicorn y genera
+`DJANGO_SECRET_KEY` automáticamente. El proyecto detecta
+`RENDER_EXTERNAL_HOSTNAME` y deriva `CSRF_TRUSTED_ORIGINS`, así que solo
+necesitas configurar `MONGODB_URI`. Guía paso a paso: [DEPLOY.md](DEPLOY.md).
+
+### Otros hostings
 
 Antes de publicar, en `.env` o en las variables de entorno del servidor:
 

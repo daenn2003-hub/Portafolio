@@ -69,6 +69,18 @@ if DEBUG and env_bool("DJANGO_SECURE_SSL", False):
 
 ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1")
 
+# Render publica el hostname asignado al servicio en esta variable. Así el
+# despliegue funciona sin tener que copiar la URL a mano.
+RENDER_EXTERNAL_HOSTNAME = os.getenv(
+    "RENDER_EXTERNAL_HOSTNAME", ""
+).strip()
+
+if (
+    RENDER_EXTERNAL_HOSTNAME
+    and RENDER_EXTERNAL_HOSTNAME not in ALLOWED_HOSTS
+):
+    ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
+
 if not DEBUG and "*" in ALLOWED_HOSTS:
     raise ImproperlyConfigured(
         "No uses '*' en DJANGO_ALLOWED_HOSTS cuando el sitio está en "
@@ -76,6 +88,16 @@ if not DEBUG and "*" in ALLOWED_HOSTS:
     )
 
 CSRF_TRUSTED_ORIGINS = env_list("DJANGO_CSRF_TRUSTED_ORIGINS")
+
+# Si no se especifican orígenes CSRF, se derivan de los hosts públicos
+# permitidos. Esto evita que el formulario falle al desplegar en Render.
+if not CSRF_TRUSTED_ORIGINS and not DEBUG:
+    CSRF_TRUSTED_ORIGINS = [
+        f"https://{host}"
+        for host in ALLOWED_HOSTS
+        if host not in {"localhost", "127.0.0.1", "[::1]", "testserver"}
+        and not host.startswith(".")
+    ]
 
 # Ruta del panel de administración. Cambiarla reduce los escaneos automatizados.
 ADMIN_URL = (
