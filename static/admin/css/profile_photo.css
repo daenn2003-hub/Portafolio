@@ -1,0 +1,7 @@
+.profile-photo-preview {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #2d3b32;
+    border-radius: 12px;
+}

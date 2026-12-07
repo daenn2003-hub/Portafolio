@@ -1,6 +1,18 @@
+import re
+
 from django import forms
 
 from .models import ContactMessage
+
+# Caracteres de control que nunca deben llegar a los campos de una sola línea.
+_SINGLE_LINE_CONTROL = re.compile(r"[\x00-\x1f\x7f]")
+# En mensajes se permiten saltos de línea y tabulaciones, pero no otros
+# caracteres de control invisibles.
+_MULTILINE_CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+
+
+def _clean_single_line(value: str) -> str:
+    return _SINGLE_LINE_CONTROL.sub("", value).strip()
 
 
 class ContactForm(forms.ModelForm):
@@ -12,6 +24,7 @@ class ContactForm(forms.ModelForm):
 
     website = forms.CharField(
         required=False,
+        max_length=200,
         label="Sitio web",
         widget=forms.TextInput(
             attrs={
@@ -76,23 +89,36 @@ class ContactForm(forms.ModelForm):
         }
 
     def clean_name(self):
-        name = self.cleaned_data["name"].strip()
+        name = _clean_single_line(self.cleaned_data["name"])
         if len(name) < 2:
             raise forms.ValidationError("El nombre es demasiado corto.")
+        if "<" in name or ">" in name:
+            raise forms.ValidationError(
+                "El nombre contiene caracteres no permitidos."
+            )
         return name
 
     def clean_email(self):
-        return self.cleaned_data["email"].strip().lower()
+        return _clean_single_line(self.cleaned_data["email"]).lower()
 
     def clean_subject(self):
-        return self.cleaned_data.get("subject", "").strip()
+        subject = _clean_single_line(self.cleaned_data.get("subject", ""))
+        if "<" in subject or ">" in subject:
+            raise forms.ValidationError(
+                "El asunto contiene caracteres no permitidos."
+            )
+        return subject
 
     def clean_message(self):
-        message = self.cleaned_data["message"].strip()
+        message = _MULTILINE_CONTROL.sub(
+            "", self.cleaned_data["message"]
+        ).strip()
         if len(message) < 10:
             raise forms.ValidationError(
                 "El mensaje debe tener al menos 10 caracteres."
             )
         if len(message) > 3000:
-            raise forms.ValidationError("El mensaje no puede superar los 3000 caracteres.")
+            raise forms.ValidationError(
+                "El mensaje no puede superar los 3000 caracteres."
+            )
         return message

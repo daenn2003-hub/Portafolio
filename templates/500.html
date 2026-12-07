@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Error del servidor | Daniel Álvarez</title>
+    <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
+    <link rel="stylesheet" href="/static/css/error.css">
+</head>
+
+<body>
+    <main>
+        <span class="error-code">ERROR 500</span>
+        <h1>Algo salió mal.</h1>
+        <p>
+            Ocurrió un error inesperado en el servidor. Inténtalo de nuevo en
+            unos minutos o vuelve al inicio.
+        </p>
+        <a href="{% url 'home' %}">Volver al inicio</a>
+    </main>
+</body>
+
+</html>

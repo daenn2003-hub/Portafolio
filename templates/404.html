@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Página no encontrada | Daniel Álvarez</title>
+    <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
+    <link rel="stylesheet" href="/static/css/error.css">
+</head>
+
+<body>
+    <main>
+        <span class="error-code">ERROR 404</span>
+        <h1>Esa página no existe.</h1>
+        <p>
+            Puede que el enlace haya cambiado o que la página se haya movido.
+            Vuelve al inicio para seguir explorando el portafolio.
+        </p>
+        <a href="{% url 'home' %}">Volver al inicio</a>
+    </main>
+</body>
+
+</html>
